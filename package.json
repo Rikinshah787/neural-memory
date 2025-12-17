@@ -1,7 +1,7 @@
 {
-  "name": "memory-api",
-  "version": "1.0.0",
-  "description": "Database-agnostic memory API for AI agents - Supabase backend",
+  "name": "memora",
+  "version": "2.0.0",
+  "description": "Memory-as-a-Service API for AI agents - Multi-tenant, MCP compatible, Vector search",
   "main": "src/index.js",
   "type": "module",
   "scripts": {
@@ -9,7 +9,14 @@
     "dev": "nodemon src/index.js",
     "test": "node --test"
   },
-  "keywords": ["ai", "memory", "supabase", "agents", "chatgpt", "api"],
+  "keywords": [
+    "ai",
+    "memory",
+    "supabase",
+    "agents",
+    "chatgpt",
+    "api"
+  ],
   "author": "",
   "license": "MIT",
   "dependencies": {

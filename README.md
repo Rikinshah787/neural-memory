@@ -1,4 +1,4 @@
-# 🧠 Memory-as-a-Service API
+# 🧠 Memora - Memory-as-a-Service for AI Agents
 
 A **database-agnostic memory backend** for AI agents. Give ChatGPT, Claude, Cursor, Comet Browser, or any AI assistant persistent memory across sessions.
 
