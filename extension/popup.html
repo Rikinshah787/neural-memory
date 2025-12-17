@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Memory</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🧠 AI Memory</h1>
+      <span id="status" class="status">Disconnected</span>
+    </header>
+    
+    <section id="setup" class="section">
+      <h2>Configuration</h2>
+      <div class="form-group">
+        <label for="apiUrl">API URL</label>
+        <input type="text" id="apiUrl" placeholder="http://localhost:3000">
+      </div>
+      <div class="form-group">
+        <label for="apiKey">API Key</label>
+        <input type="password" id="apiKey" placeholder="mem_xxxxxxxx">
+      </div>
+      <button id="saveBtn" class="btn primary">Save & Connect</button>
+    </section>
+    
+    <section id="memories" class="section hidden">
+      <h2>Recent Memories</h2>
+      <div id="memoryList" class="memory-list">
+        <p class="empty">No memories yet</p>
+      </div>
+      <div class="actions">
+        <button id="refreshBtn" class="btn">Refresh</button>
+        <button id="clearBtn" class="btn danger">Clear All</button>
+      </div>
+    </section>
+    
+    <section id="addMemory" class="section hidden">
+      <h2>Add Memory</h2>
+      <div class="form-group">
+        <textarea id="newMemory" placeholder="Enter a memory to store..."></textarea>
+      </div>
+      <button id="addBtn" class="btn primary">Store Memory</button>
+    </section>
+    
+    <footer>
+      <p>Powered by your Supabase database</p>
+    </footer>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
