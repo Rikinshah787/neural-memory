@@ -1,6 +1,6 @@
 # 🧠 Memora - Memory-as-a-Service for AI Agents
 
-A **database-agnostic memory backend** for AI agents. Give ChatGPT, Claude, Cursor, Comet Browser, or any AI assistant persistent memory across sessions.
+A **database-agnostic memory backend** for AI agents. Give ChatGPT, Claude, Cursor, Comet Browser or any AI assistant persistent memory across sessions.
 
 ![Version](https://img.shields.io/badge/version-2.0.0-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
